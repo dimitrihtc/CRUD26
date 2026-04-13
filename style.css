@@ -1,0 +1,65 @@
+
+@import "../node_modules/bootstrap/scss/functions";
+
+@import "../node_modules/bootstrap/scss/variables";
+@import "../node_modules/bootstrap/scss/mixins";
+
+
+@import "../node_modules/bootstrap/scss/root";
+@import "../node_modules/bootstrap/scss/reboot";
+@import "../node_modules/bootstrap/scss/type";
+
+
+html, body {
+    height: 100%;
+    
+}
+
+body {
+    background-color: #1f1d20;
+    color:#000000;
+    min-height: 100vh;
+
+}
+
+
+.hero { 
+    background: linear-gradient(135deg, #0f172a, #1d4ed8);
+    color: #ffffff;
+    border-radius: 24px;
+ }
+
+.card { 
+    background-color: #ffffff;
+    border: 0; 
+    border-radius: 20px; 
+    box-shadow: 0 10px 30px rgba(15, 23, 42, .08); 
+}
+
+.table thead th { 
+    white-space: nowrap; 
+}
+
+.section-title { 
+    letter-spacing: .2px; 
+}
+
+.soft-badge { 
+    background: rgb(255, 255, 255); 
+    border: 1px solid rgba(255,255,255,.18); 
+}
+
+.small-muted { 
+    color: #64748b; 
+    font-size: .92rem; 
+}
+
+.action-btns .btn { 
+    margin-right: .35rem; 
+}
+
+.sticky-topbar { 
+    position: sticky; 
+    top: 0; 
+    z-index: 1020; 
+}

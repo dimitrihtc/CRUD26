@@ -1,0 +1,25 @@
+body {
+    background: #e0e2e8;
+    color: white;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.car-img {
+    height: 200px;
+    object-fit: cover;
+}
+
+#menuh1 {
+     color: rgb(51, 72, 206);
+
+}
